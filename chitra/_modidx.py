@@ -81,7 +81,9 @@ d = { 'settings': { 'branch': 'main',
                              'chitra.core.overlap': ('core.html#overlap', 'chitra/core.py'),
                              'chitra.core.paint': ('core.html#paint', 'chitra/core.py'),
                              'chitra.core.paste': ('core.html#paste', 'chitra/core.py'),
+                             'chitra.core.quad': ('core.html#quad', 'chitra/core.py'),
                              'chitra.core.save': ('core.html#save', 'chitra/core.py'),
                              'chitra.core.sheet': ('core.html#sheet', 'chitra/core.py'),
                              'chitra.core.size': ('core.html#size', 'chitra/core.py'),
-                             'chitra.core.thumb': ('core.html#thumb', 'chitra/core.py')}}}
+                             'chitra.core.thumb': ('core.html#thumb', 'chitra/core.py'),
+                             'chitra.core.warp': ('core.html#warp', 'chitra/core.py')}}}
