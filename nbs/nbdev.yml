@@ -1,0 +1,14 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "chitra"
+  site-url: "https://vedicreader.github.io/chitra"
+  description: "image editing as tools: a mask, an op that respects it, and the numbers that say what changed"
+  repo-branch: main
+  repo-url: "https://github.com/vedicreader/chitra"
+
+format-links:
+  - html
+  - format: commonmark
+    text: Markdown
