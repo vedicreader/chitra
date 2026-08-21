@@ -86,4 +86,5 @@ d = { 'settings': { 'branch': 'main',
                              'chitra.core.sheet': ('core.html#sheet', 'chitra/core.py'),
                              'chitra.core.size': ('core.html#size', 'chitra/core.py'),
                              'chitra.core.thumb': ('core.html#thumb', 'chitra/core.py'),
+                             'chitra.core.views_needed': ('core.html#views_needed', 'chitra/core.py'),
                              'chitra.core.warp': ('core.html#warp', 'chitra/core.py')}}}
