@@ -28,6 +28,19 @@ changed(im, out)                                # {'frac': 0.049, 'bbox': (153, 
 `changed` is the point. An edit that claims to blur one car and reports 94% of the frame moved has
 failed. The number says so before anyone looks at the picture.
 
+## As tools
+
+``` sh
+chitra views_needed "move the fence back so a car can drive in"
+chitra mask_labels labels.png 4 --out=fence.png      # a class out of anya's label map
+chitra measure_masks fence.png car.png --px_per_m=179
+chitra replace_region a.png b.png fence.png          # take that part from another take
+chitra compare_images a.png a.v1.png --mask=fence.png
+```
+
+`chitra.tools.TOOLS` is the same 29 functions for `Chat(tools=...)`: paths in, small JSON out, a new
+`name.vN.png` for every edit, and a number for what moved. `SAFE` is the subset that only reads.
+
 ## What is in the core
 
 | group | what it does |
@@ -38,6 +51,8 @@ failed. The number says so before anyone looks at the picture.
 | ops | `op(im, name, mask=)` over `OPS`: blur, sharpen, smooth, median, denoise, gray, bright, contrast, saturate, gamma, clahe, posterize, pixelate, fractal |
 | composite | `cut`, `paste`, `graft`, `align`, `inpaint`, `erase`, `move`, `match`, `grabcut`, `edges` |
 | annotate | `outline`, `paint`, `boxes`, `grid`, `sheet` |
+| ground | `ruler`, `ground`, `plan_point`, `plan_dist`, `to_plan`, `reaches` |
+| structure | `runs`, `stamp`, `tile_steps`, `tile_along`, `nextver`, `views_needed` |
 
 Two of those are worth knowing about before reading the rest.
 

@@ -38,8 +38,15 @@ all = ["chitra[anya]"]
 Repository = "https://github.com/vedicreader/chitra"
 Documentation = "https://vedicreader.github.io/chitra/"
 
+[project.scripts]
+chitra = "chitra.tools:main"
+
 [project.entry-points.nbdev]
 chitra = "chitra._modidx:d"
+
+# ramabana resolves a `package:resource.md` value to the packaged skill body
+[project.entry-points.pyskills]
+chitra = "chitra:SKILL.md"
 
 [tool.nbdev]
 
