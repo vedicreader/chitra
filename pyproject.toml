@@ -57,6 +57,7 @@ path = "chitra/__init__.py"
 
 [tool.fastship]
 ship-path = "nbs"
+branch = "claude/image-toolkit-architecture-0kyeo5"
 math = "dollars"
 title = "chitra"
 site-url = "https://vedicreader.github.io/chitra"
