@@ -41,15 +41,11 @@ Documentation = "https://vedicreader.github.io/chitra/"
 [project.scripts]
 chitra = "chitra.tools:main"
 
-[project.entry-points.nbdev]
-chitra = "chitra._modidx:d"
-
-# ramabana resolves a `package:resource.md` value to the packaged skill body
 [project.entry-points.pyskills]
 chitra = "chitra:SKILL.md"
 
-[tool.nbdev]
-
+[project.entry-points.fastship]
+chitra = "chitra._modidx:d"
 [tool.hatch.build.targets.wheel]
 packages = ["chitra"]
 
@@ -59,10 +55,20 @@ include = ["/chitra", "/README.md", "/pyproject.toml"]
 [tool.hatch.version]
 path = "chitra/__init__.py"
 
+[tool.fastship]
+ship-path = "nbs"
+branch = "claude/image-toolkit-architecture-0kyeo5"
+math = "dollars"
+title = "chitra"
+site-url = "https://vedicreader.github.io/chitra"
+description = "image editing as tools: a mask, an op that respects it, and the numbers that say what changed"
+open-graph = true
+twitter-card = true
+toc = true
 [dependency-groups]
 dev = [
     "chitra[all]",
-    "nbdev>=3.1.0",
+    "fastship>=0.1.56",
     "notebook>=7.6.0",
     "ipykernel>=7.3.0",
 ]
